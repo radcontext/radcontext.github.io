@@ -1,6 +1,6 @@
 # radcontext.github.io
 
-Project homepage for **RadContext**: clinical context-grounded radiology AI (Sohn Lab, UCSF Radiology & Biomedical Imaging).
+Project homepage for **RadContext**, served at https://radcontext.ai: clinical context-grounded radiology AI (Sohn Lab, UCSF Radiology & Biomedical Imaging).
 
 Static site, no build step. GitHub Pages serves `index.html` from the repo root (`.nojekyll` disables Jekyll).
 
